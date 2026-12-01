@@ -1,2 +1,2 @@
-print("Hello, Git and GitHub!")
-print("My first Git practical.")
+print("Hello from Feature 1!")
+print("This is branch one.")
